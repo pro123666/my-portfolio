@@ -16,7 +16,7 @@ const ProjectCard = ({ project }: ProjectCardProps) => {
 
   const [currentIndex, setCurrentIndex] = useState(0);
 
-  const hasMultipleImages = images.length > 0;
+  const hasMultipleImages = images.length > 1;
 
   const showPrev = (event: MouseEvent<HTMLButtonElement>) => {
     event.preventDefault();
