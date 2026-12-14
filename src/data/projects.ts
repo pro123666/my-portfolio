@@ -10,11 +10,11 @@ export type Project = {
 
 export const projects: Project[] = [
   {
-    id: 'portfolio',
-    name: '个人作品集网站',
-    description: '使用vivo  x300pro打造的个人作品集网站。',
-    techStack: ['Ants', 'photographer'],
-    imageUrls: ['/14350683_1.jpg', '/4499.jpg_wh860.jpg']
+    id: 'inkforge',
+    name: 'InkForge 超清漫画站',
+    description: '用 AI 超分辨率（Real-ESRGAN x4）修复漫画画质的在线阅读站，收录 13 部作品、6024 章，累计修复 42,434 页。',
+    techStack: ['Real-ESRGAN', 'AI 超分', 'Web'],
+    link: 'https://inkforgecomics.top'
   },
   {
     id: 'kickoff-riot',
@@ -31,5 +31,12 @@ export const projects: Project[] = [
     techStack: ['JavaScript', 'Web Audio', 'localStorage'],
     imageUrl: '/projects/fuseword-2.png',
     link: 'https://github.com/pro123666/fuseword2'
+  },
+  {
+    id: 'portfolio',
+    name: '个人作品集网站',
+    description: '就是你现在看的这个站，展示我的项目和技能。',
+    techStack: ['React', 'TypeScript', 'Vite', 'Tailwind CSS'],
+    link: 'https://github.com/pro123666/my-portfolio'
   }
 ];
